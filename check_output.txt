@@ -1,0 +1,16 @@
+No official checking program. Supplemental checks only.
+
+python3 -I -B submission/endpoint.py
+H, model count, residual/sqrt(H) after two terms, after three terms, after log terms
+32 107 -0.2902678433 -0.831433414 -0.5237451671
+256 6676 -0.2061236157 -1.005341178 -0.2170868809
+4096 1700502 -0.1748364038 -2.018983149 -0.2492136414
+100000 1013227066 -0.1546187189 -3.582521221 -0.1986479624
+10000000 10132119891621 -0.1454371273 -6.790470407 -0.1702849764
+1000000000 101321183795117943 -0.1436302503 -10.76623471 0.1646520782
+1000000000000 101321183642490556014114 -0.1433089022 -19.11009306 0.3013254788
+Sign reversal and omission of logarithmic terms detected at the final scale.
+
+python3 -I -B submission/identities.py
+Background, density and moving-minimum jet identities; omitted displacement rejected.
+Green fluxes and endpoint expansion through all unbounded terms: OK
